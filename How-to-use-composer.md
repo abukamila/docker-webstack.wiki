@@ -1,0 +1,14 @@
+1. install composer
+```
+docker pull composer
+```
+2. go inside project file eg:
+```
+/projects/my-project
+```
+3. run the following command
+```
+docker run --rm --interactive --tty \
+    --volume $PWD:/app \
+    composer install
+```
