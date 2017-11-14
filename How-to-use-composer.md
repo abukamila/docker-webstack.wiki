@@ -9,6 +9,6 @@ docker pull composer
 3. run the following command
 ```
 docker run --rm --interactive --tty \
-    --volume $PWD:/app \
-    composer install
+   --volume $PWD:/app \
+   composer install --ignore-platform-reqs --no-scripts
 ```
