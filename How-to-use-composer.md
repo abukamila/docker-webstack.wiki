@@ -16,3 +16,9 @@ alternative. ( windows )
 ```
 docker run --rm --interactive --tty --volume "$(pwd):/app" composer install --ignore-platform-reqs --no-scripts
 ```
+
+or shorter
+
+```
+docker run --rm -v $(pwd):/app composer/composer install --ignore-platform-reqs --no-scripts
+```
