@@ -20,5 +20,5 @@ docker run --rm --interactive --tty --volume "$(pwd):/app" composer install --ig
 or shorter
 
 ```
-docker run --rm -v $(pwd):/app composer/composer install --ignore-platform-reqs --no-scripts
+docker run --rm -v "$(pwd):/app" composer/composer install --ignore-platform-reqs --no-scripts
 ```
