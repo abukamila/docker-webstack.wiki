@@ -22,3 +22,8 @@ or shorter
 ```
 docker run --rm -v "$(pwd):/app" composer/composer install --ignore-platform-reqs --no-scripts
 ```
+
+an example to create laravel project
+```
+docker run --rm -v "$(pwd):/app" composer/composer create-project --prefer-dist laravel/laravel src --ignore-platform-reqs --no-scripts
+```
