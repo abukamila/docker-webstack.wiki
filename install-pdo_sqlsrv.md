@@ -1,3 +1,4 @@
+```
 # Install the Microsoft ODBC driver for SQL Server
 RUN curl https://packages.microsoft.com/keys/microsoft.asc | apt-key add -
 RUN curl https://packages.microsoft.com/config/debian/10/prod.list > /etc/apt/sources.list.d/mssql-release.list
@@ -13,3 +14,4 @@ RUN pecl config-set php_ini /etc/php/7.4/fpm/php.ini \
     && pecl install pdo_sqlsrv \
     && echo 'extension=sqlsrv.so' >> /usr/local/etc/php/conf.d/sqlsrv.ini \
     && echo 'extension=pdo_sqlsrv.so' >> /usr/local/etc/php/conf.d/sqlsrv.ini 
+```
