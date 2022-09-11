@@ -11,5 +11,8 @@
 ---
 
 cloudflare.ini
+-
+```
 dns_cloudflare_email = email@example.com
 dns_cloudflare_api_key = "CLOUDFLARE_API_KEY"
+```
