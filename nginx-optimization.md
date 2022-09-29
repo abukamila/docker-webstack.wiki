@@ -297,4 +297,21 @@ header('X-RateLimit-Reset: '. $usage->getResetTime()->getTimestamp());
 die();
 ```
 
+# Ring Down Chain
+conf.d/chain.conf
+```
+server {
+    location @php {
+        # ...
+        fastcgi_intercept_errors on;
+        recursive_error_pages on;
+        
+        error_page 404 = @NextInLine;
+    }
 
+    location @NextInLine{
+        # ...
+    }
+
+}
+```
