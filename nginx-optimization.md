@@ -89,6 +89,7 @@ upstream php-pool{
 
     server 192.168.1.4:9000 backup; # backup akan ignore by round robin
 }
+```
 
 # Keep Alive
 conf.d/php-pool.conf
