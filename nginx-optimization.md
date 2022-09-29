@@ -41,6 +41,41 @@ server{
         fastcgi_param    SCRIPT_FILENAME /var/www/php/index.php;         
     }
 }
+```
+
+# usual PHP
+
+```
+    location / {
+        root /var/www/html;
+        index index.html index.htm;
+    }
+
+    location ~ \.php$ {
+        root html;
+        fastcgi_pass     127.0.0.1:9000;
+        fastcgi_index    index.php
+        include          fastcgi_params;
+        fastcgi_param    SCRIPT_FILENAME /var/www/php/index.php;         
+    }
+}
+```
+
+simplify
+```
+    root /var/www/html;
+    location / {
+        try_files $uri $uri/ @php;
+    }
+
+    location @php {
+        fastcgi_pass     127.0.0.1:9000;
+        include          fastcgi_params;
+        fastcgi_param    SCRIPT_FILENAME /var/www/php/index.php;         
+    }
+}
+```
+
 
 # Load Balancing
 conf.d/php-pool.conf
