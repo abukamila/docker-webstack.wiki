@@ -6,7 +6,7 @@
     certbot/dns-cloudflare certonly \
   --dns-cloudflare \
   --dns-cloudflare-credentials /var/cloudflare.ini \
-  -d *.katsini.com
+  -d *.okdii.com
 
 ---
 
